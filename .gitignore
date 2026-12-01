@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Local queue and conversion history
+conversion-state.json
+conversion-state-*.tmp
+conversion-results.csv
+HandBrakeCLI.exe
+legacy/
+
+# Windows and editor files
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.lnk

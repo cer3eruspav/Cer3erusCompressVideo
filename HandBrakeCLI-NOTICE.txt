@@ -1,0 +1,13 @@
+HandBrakeCLI 1.11.2
+
+HandBrake is a third-party open-source project:
+https://handbrake.fr/
+
+Source code:
+https://github.com/HandBrake/HandBrake/tree/1.11.2
+
+License: GNU General Public License, version 2.
+See HandBrakeCLI-COPYING.txt for the license text.
+
+HandBrakeCLI.exe is not owned by CER3ERUS TECH and is governed by its
+own license terms.
